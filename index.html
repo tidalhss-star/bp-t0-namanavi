@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>나마나비 - 마케팅 자동화 에이전트 라이선스 서버 | BPaaS 라이선스 허브</title>
+<meta name="description" content="나마나비는 BPaaS 라이선스 허브로서 마케팅 자동화 에이전트 라이선스 서버를 제공합니다. 데이터 기반 자동화 솔루션으로 비즈니스 효율을 극대화하세요. 엔터프라이즈급 라이선스 관리 및 서버 인프라 지원.">
+<meta name="keywords" content="마케팅 자동화 에이전트 라이선스 서버, BPaaS 라이선스 허브, 마케팅 자동화, 에이전트 라이선스, 라이선스 서버, namanavi, 마케팅 자동화 에이전트, 자동화 서버 라이선스">
+<meta name="bpaas-design-system" content="brutalist-avantgarde">
+<meta name="bpaas-design-theme" content="kr-neon-void">
+<link rel="canonical" href="https://namanavi.com/">
+
+<!-- OG 메타 -->
+<meta property="og:title" content="나마나비 - 마케팅 자동화 에이전트 라이선스 서버">
+<meta property="og:description" content="BPaaS 라이선스 허브 나마나비: 엔터프라이즈 마케팅 자동화 에이전트 라이선스 서버. 데이터 기반 자동화로 ROI를 극대화하세요.">
+<meta property="og:url" content="https://namanavi.com/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og-image.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="나마나비">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="나마나비 - 마케팅 자동화 에이전트 라이선스 서버">
+<meta name="twitter:description" content="BPaaS 라이선스 허브 나마나비: 엔터프라이즈 마케팅 자동화 에이전트 라이선스 서버. 데이터 기반 자동화로 ROI를 극대화하세요.">
+<meta name="twitter:image" content="og-image.svg">
+
+<!-- JSON-LD Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "나마나비",
+  "url": "https://namanavi.com/",
+  "logo": "https://namanavi.com/logo.svg",
+  "description": "BPaaS 라이선스 허브. 마케팅 자동화 에이전트 라이선스 서버 제공.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "KR"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+82-10-6279-0862",
+    "contactType": "sales",
+    "availableLanguage": ["ko", "en"]
+  },
+  "sameAs": [
+    "https://namanavi.com/"
+  ]
+}
+</script>
+
+<style>
+/* ===== RESET & BASE ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Impact', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #000000;
+  color: #ffffff;
+  line-height: 1.3;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img, svg, video {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: #ff3b00;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+/* ===== TYPOGRAPHY ===== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Impact', system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(3rem, 10vw, 6rem);
+  line-height: 0.9;
+  margin-bottom: 0.5em;
+  color: #ffffff;
+}
+
+h2 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1;
+  margin-bottom: 0.4em;
+  color: #ff3b00;
+}
+
+h3 {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  line-height: 1.1;
+  margin-bottom: 0.3em;
+}
+
+p {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 1em;
+  max-width: 65ch;
+}
+
+/* ===== BRUTALIST ELEMENTS ===== */
+.brutal-border {
+  border: 4px solid #ffffff;
+}
+
+.brutal-border-accent {
+  border: 4px solid #ff3b00;
+}
+
+.brutal-bg-accent {
+  background-color: #ff3b00;
+  color: #000000;
+}
+
+.brutal-rotate {
+  transform: rotate(-2deg);
+}
+
+.brutal-rotate-rev {
+  transform: rotate(2deg);
+}
+
+.brutal-skew {
+  transform: skewX(-3deg);
+}
+
+.brutal-overlap {
+  margin-top: -2rem;
+}
+
+.brutal-full-bleed {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+}
+
+.oversize-text {
+  font-size: clamp(5rem, 18vw, 12rem);
+  line-height: 0.8;
+  font-family: 'Impact', system-ui, sans-serif;
+  color: #ff3b00;
+  text-align: center;
+  word-break: break-word;
+}
+
+/* ===== LAYOUT ===== */
+.container {
+  padding: 24px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 40px 0;
+  border-bottom: 4px solid #ff3b00;
+  margin-bottom: 0;
+}
+
+.section:last-of-type {
+  border-bottom: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* ===== HEADER / NAV ===== */
+header {
+  background: #000000;
+  border-bottom: 4px solid #ffffff;
+  padding: 16px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 2rem;
+  font-family: 'Impact', system-ui, sans-serif;
+  color: #ff3b00;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.logo span {
+  color: #ffffff;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+nav a {
+  font-family: system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 8px 4px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+nav a:hover {
+  border-bottom-color: #ff3b00;
+  text-decoration: none;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: 2px solid #ffffff;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 3px;
+  background: #ffffff;
+  border-radius: 0;
+}
+
+/* Mobile Nav */
+.mobile-nav {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #000000;
+  border-bottom: 4px solid #ff3b00;
+  padding: 24px;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.mobile-nav.open {
+  display: flex;
+}
+
+.mobile-nav a {
+  font-family: system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #ffffff;
+  text-transform: uppercase;
+  padding: 12px 0;
+  border-bottom: 2px solid #222;
+}
+
+.mobile-nav a:last-child {
+  border-bottom: none;
+}
+
+/* ===== HERO ===== */
+.hero {
+  padding: 80px 24px 60px;
+  background: #000000;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -20%;
+  right: -10%;
+  width: 60%;
+  height: 140%;
+  background: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 20px,
+    rgba(255, 59, 0, 0.08) 20px,
+    rgba(255, 59, 0, 0.08) 40px
+  );
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 100%;
+}
+
+.hero h1 {
+  font-size: clamp(3.5rem, 12vw, 7rem);
+  line-height: 0.85;
+  color: #ffffff;
+  margin-bottom: 0.2em;
+  text-shadow: 4px 4px 0 #ff3b00;
+}
+
+.hero h1 .accent {
+  color: #ff3b00;
+  text-shadow: none;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  max-width: 600px;
+  margin-bottom: 2rem;
+  color: #cccccc;
+}
+
+.hero-cta {
+  display: inline-block;
+  background: #ff3b00;
+  color: #000000;
+  font-family: 'Impact', system-ui, sans-serif;
+  font-size: 1.5rem;
+  padding: 16px 48px;
+  border: 4px solid #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.hero-cta:hover {
+  background: #ffffff;
+  color: #000000;
+  border-color: #ff3b00;
+  text-decoration: none;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 48px;
+  flex-wrap: wrap;
+}
+
+.hero-stat {
+  font-family: 'Impact', system-ui, sans-serif;
+  font-size: 2.5rem;
+  color: #ff3b00;
+  line-height: 1;
+}
+
+.hero-stat span {
+  display: block;
+  font-family: system-ui, sans-serif;
+  font-size: 0.8rem;
+  color: #888;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ===== SECTIONS ===== */
+.section-title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 24px;
+  border-left: 8px solid #ff3b00;
+  padding-left: 16px;
+}
+
+/* Feature Cards */
+.feature-card {
+  background: #111;
+  border: 4px solid #333;
+  padding: 24px;
+  transition: border-color 0.3s, transform 0.2s;
+}
+
+.feature-card:hover {
+  border-color: #ff3b00;
+  transform: translate(-4px, -4px);
+}
+
+.feature-card .icon {
+  font-size: 3rem;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.feature-card h3 {
+  font-size: 1.4rem;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.feature-card p {
+  font-size: 0.95rem;
+  color: #aaaaaa;
+}
+
+/* UGC Review Cards */
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.review-card {
+  background: #111;
+  border: 4px solid #ffffff;
+  padding: 20px;
+  transform: rotate(-1deg);
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.review-card:nth-child(even) {
+  transform: rotate(1deg);
+}
+
+.review-card:hover {
+  border-color: #ff3b00;
+  transform: rotate(0deg) scale(1.02);
+}
+
+.review-card .stars {
+  color: #ff3b00;
+  font-size: 1.2rem;
+  letter-spacing: 4px;
+  margin-bottom: 8px;
+}
+
+.review-card blockquote {
+  font-family: system-ui, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  color: #cccccc;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.review-card .reviewer {
+  font-family: system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #ffffff;
+}
+
+.review-card .reviewer span {
+  color: #888;
+  font-weight: 400;
+  font-size: 0.8rem;
+}
+
+/* CTA Section */
+.cta-section {
+  background: #ff3b00;
+  padding: 64px 24px;
+  text-align: center;
+  border-top: 4px solid #ffffff;
+  border-bottom: 4px solid #ffffff;
+}
+
+.cta-section h2 {
+  color: #000000;
+  font-size: clamp(2rem, 6vw, 4rem);
+  margin-bottom: 16px;
+}
+
+.cta-section p {
+  color: #111;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 24px;
+}
+
+.cta-section .hero-cta {
+  background: #000000;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.cta-section .hero-cta:hover {
+  background: #ffffff;
+  color: #000000;
+  border-color: #000000;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #000000;
+  border-top: 4px solid #ff3b00;
+  padding: 40px 24px 24px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+footer h4 {
+  font-family: 'Impact', system-ui, sans-serif;
+  font-size: 1.2rem;
+  color: #ff3b00;
+  margin-bottom: 12px;
+}
+
+footer p, footer li {
+  font-family: system-ui, sans-serif;
+  font-size: 0.9rem;
+  color: #888;
+  line-height: 1.6;
+}
+
+footer a {
+  color: #ffffff;
+}
+
+footer a:hover {
+  color: #ff3b00;
+}
+
+.footer-bottom {
+  border-top: 2px solid #222;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-family: system-ui, sans-serif;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .grid-2, .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.5rem, 15vw, 4rem);
+  }
+
+  .hero-stats {
+    gap: 24px;
+  }
+
+  .hero-stat {
+    font-size: 2rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cta-section {
+    padding: 48px 16px;
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 16px;
+  }
+
+  .hero {
+    padding: 48px 16px 40px;
+  }
+
+  .section {
+    padding: 24px 0;
+  }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">NAMA<span>NAVI</span></div>
+    <nav>
+      <a href="/">홈</a>
+      <a href="#features">서비스</a>
+      <a href="#reviews">리뷰</a>
+      <a href="tel:01062790862">010-6279-0862</a>
+    </nav>
+    <button class="hamburger" aria-label="메뉴 열기" onclick="toggleMobileMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="/" onclick="toggleMobileMenu()">홈</a>
+    <a href="#features" onclick="toggleMobileMenu()">서비스</a>
+    <a href="#reviews" onclick="toggleMobileMenu()">리뷰</a>
+    <a href="tel:01062790862" onclick="toggleMobileMenu()">010-6279-0862</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>
+        마케팅 자동화<br>
+        <span class="accent">에이전트 라이선스</span><br>
+        서버 솔루션
+      </h1>
+      <p>BPaaS 라이선스 허브 나마나비는 데이터 기반 마케팅 자동화 에이전트 라이선스 서버를 제공합니다. 엔터프라이즈급 인프라로 비즈니스의 마케팅 효율을 극대화하고 ROI를 300% 이상 향상시키는 검증된 플랫폼.</p>
+      <a href="tel:01062790862" class="hero-cta">상담 문의 →</a>
+      <div class="hero-stats">
+        <div class="hero-stat">450+ <span>기업 고객</span></div>
+        <div class="hero-stat">99.97% <span>서버 가동률</span
+</body>
+</html>
